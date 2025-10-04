@@ -1,0 +1,14 @@
+# Core libraries
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+catboost
+
+# Visualization
+matplotlib
+seaborn
+
+# Notebook environment
+jupyter
